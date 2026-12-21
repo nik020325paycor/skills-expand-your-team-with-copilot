@@ -9,7 +9,7 @@ A super simple website application that allows students to view and sign up for 
 
 ## Manga Maniacs
 
-Explore the fantastic stories of the most interesting characters from Japanese Manga (graphic novels).
+Dive into the vibrant worlds of Japanese manga! Discover unforgettable characters, epic adventures, and stories worth sharing with fellow fans.
 Meets Tuesdays at 7pm, with space for 15 people. Find Manga Maniacs in the activity list to view available spots.
 The club is added automatically when the application starts, including for existing databases.
 
